@@ -429,23 +429,96 @@ fieldset {
     border: 2px solid var(--border);
 }
 
-/* Tables */
+/* ---------- Table Styling ---------- */
+
+.table-wrap {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    margin: 1rem 0;
+}
 
 table {
+    width: 100%;
     border-collapse: collapse;
-    margin: 1rem 0;
+    table-layout: fixed;
+    margin: 0;
     background-color: var(--surface);
 }
 
 th,
 td {
     border: 1px solid var(--border);
-    padding: 0.5rem 0.75rem;
+    padding: 0.75rem;
+    text-align: left;
+    vertical-align: top;
+    overflow-wrap: break-word;
+}
+
+th {
+    background-color: var(--primary);
+    color: white;
+    font-weight: 600;
 }
 
 caption {
+    caption-side: top;
+    text-align: left;
     font-weight: 600;
-    padding: 0.5rem;
+    padding: 0.75rem 0;
+    color: var(--primary);
+}
+
+/* Projects Summary column proportions */
+
+.projects-table {
+    min-width: 680px;
+}
+
+.projects-table th:nth-child(1) {
+    width: 20%;
+}
+
+.projects-table th:nth-child(2) {
+    width: 24%;
+}
+
+.projects-table th:nth-child(3) {
+    width: 38%;
+}
+
+.projects-table th:nth-child(4) {
+    width: 18%;
+}
+
+/* Academic Record column proportions */
+
+.academic-table {
+    min-width: 650px;
+}
+
+.academic-table th:nth-child(1) {
+    width: 38%;
+}
+
+.academic-table th:nth-child(2) {
+    width: 22%;
+}
+
+.academic-table th:nth-child(3) {
+    width: 15%;
+}
+
+.academic-table th:nth-child(4) {
+    width: 25%;
+}
+
+.academic-table td[rowspan] {
+    vertical-align: top;
+}
+
+.academic-table tfoot td {
+    font-weight: 600;
 }
 
 /* Nested Lists */
@@ -689,11 +762,6 @@ textarea {
     max-width: 100%;
 }
 
-.table-wrap {
-    max-width: 100%;
-    overflow-x: auto;
-}
-
 /* Make embedded media responsive */
 
 video,
@@ -802,8 +870,6 @@ iframe {
         color: #0f1722;
     }
 
-    /* Keep the header hire button readable on its gold background */
-
     header .btn {
         color: #111111;
     }
@@ -817,6 +883,108 @@ iframe {
     .btn,
     nav a {
         min-height: 44px;
+    }
+
+}
+
+/* ---------- Lab 27: Transitions and animations ---------- */
+
+/* Part A — Smooth hover transitions */
+
+.btn,
+nav a {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.card img {
+    transition: opacity 0.3s ease;
+}
+
+.card {
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background-color 0.3s ease;
+}
+
+/* Only enable the lifting hover effect on devices that support hover */
+
+@media (hover: hover) {
+
+    .card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    }
+
+}
+
+/* Part B — Header text fades in from below */
+
+@keyframes fadeUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+.hero-text {
+    animation: fadeUp 0.8s ease-out 0.2s both;
+}
+
+/* Spin the MM logo once when the page loads */
+
+@keyframes spin {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+#logo {
+    animation: spin 1s ease-out;
+}
+
+/* Make the New badge pulse gently */
+
+@keyframes pulse {
+
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}
+
+.badge {
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+/* Part C — Respect visitors who prefer reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    * {
+        animation: none !important;
+        transition: none !important;
     }
 
 }
