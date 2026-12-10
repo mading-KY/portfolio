@@ -462,3 +462,27 @@ footer a:visited {
 dialog::backdrop {
     background-color: rgba(46, 31, 158, 0.6);
 }
+
+/* ---------- Lab 21: Float and overflow ---------- */
+
+.screenshot {
+    float: left;
+    width: 45%;
+    margin: 0 1.5rem 1rem 0;
+}
+
+.card h3,
+.card details {
+    clear: both;
+}
+
+.card {
+    overflow: auto;
+}
+
+pre {
+    background-color: #22313f;
+    color: #e4e9f0;
+    padding: 1rem;
+    overflow: auto;
+}
