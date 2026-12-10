@@ -14,17 +14,17 @@
     <!-- Personalized favicon -->
     <link rel="icon" type="image/png" href="images/favicon.png?v=2">
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
-rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+          rel="stylesheet">
 
-<link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css">
 
 </head>
 
 
 <body>
 
-    <header>
+    <header id="top">
 
         <img src="images/profile.jpg"
              alt="Portrait of Mading Majok"
@@ -39,23 +39,13 @@ rel="stylesheet">
 
         <h1>Mading Majok — Software Engineer</h1>
 
-        
-<p class="tagline">Software Engineering Student — Software, Databases & AI/Data</p>
+        <p class="tagline">Software Engineering Student — Software, Databases & AI/Data</p>
 
         <p>
             Software Engineering student exploring web applications,
             systems, and the craft of building useful software.
         </p>
 
- <nav>
-    <a href="index.html">Home</a>
-    <a href="projects.html">Projects</a>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects-section">All Projects</a>
-    <a href="#education">Education</a>
-    <a href="#contact">Contact</a>
-</nav>
 
         <button type="button" class="btn" onclick="openHireDialog()">Hire me</button>
 
@@ -84,6 +74,16 @@ rel="stylesheet">
         </dialog>
 
     </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects-section">All Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
 
 
     <main>
@@ -124,7 +124,7 @@ rel="stylesheet">
             </p>
 
             <pre><code>print("Hello, Mading!")
-                
+
                 # this loop prints a greeting three times, once for each value of i</code></pre>
 
             <h3>Hear my introduction</h3>
@@ -281,7 +281,7 @@ rel="stylesheet">
 
             <article class="card">
 
-                <h3>JunubMart</h3>
+                <h3>JunubMart <span class="badge">New</span></h3>
 
                 <p>
                     <strong>JunubMart</strong> is a Django-based marketplace for buying, selling,
@@ -769,6 +769,8 @@ rel="stylesheet">
         });
 
     </script>
+
+    <a href="#top" class="back-to-top">↑ Top</a>
 
 </body>
 </html>
