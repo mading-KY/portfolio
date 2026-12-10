@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -164,106 +165,129 @@
 
             <h2>Skills</h2>
 
-            <h3>Technical Skills</h3>
+            <div class="skills-grid">
 
-            <ul>
+                <!-- TECHNICAL SKILLS -->
+                <div class="skill-group">
 
-                <li>
-                    Programming
-
-                    <ul>
-                        <li>Python</li>
-                        <li>C++</li>
-                        <li>Java</li>
-                    </ul>
-                </li>
-
-                <li>
-                    Web Development
+                    <h3>Technical Skills</h3>
 
                     <ul>
-                        <li><abbr title="HyperText Markup Language">HTML</abbr></li>
-                        <li>CSS</li>
-                        <li>Django</li>
+
+                        <li>
+                            Programming
+
+                            <ul>
+                                <li>Python</li>
+                                <li>C++</li>
+                                <li>Java</li>
+                            </ul>
+                        </li>
+
+                        <li>
+                            Web Development
+
+                            <ul>
+                                <li><abbr title="HyperText Markup Language">HTML</abbr></li>
+                                <li>CSS</li>
+                                <li>Django</li>
+                            </ul>
+                        </li>
+
+                        <li>
+                            Development Tools
+
+                            <ul>
+                                <li>Git</li>
+                                <li>GitHub</li>
+                                <li>VS Code</li>
+                                <li>PyCharm</li>
+                            </ul>
+                        </li>
+
                     </ul>
-                </li>
 
-                <li>
-                    Development Tools
+                </div>
 
-                    <ul>
-                        <li>Git</li>
-                        <li>GitHub</li>
-                        <li>VS Code</li>
-                        <li>PyCharm</li>
-                    </ul>
-                </li>
+                <!-- SKILL LEVELS AND CHART -->
+                <div class="skill-group">
 
-            </ul>
+                    <h3>Skill Levels</h3>
 
-            <h3>Learning Roadmap</h3>
+                    <p class="skill-row">
+                        <label for="lvl-python">Python:</label>
+                        <meter id="lvl-python" value="0.8" min="0" max="1">80%</meter>
+                    </p>
 
-            <ol>
-                <li>Strengthen programming and problem-solving skills</li>
-                <li>Build practical web applications</li>
-                <li>Improve backend development with Django</li>
-                <li>Study data structures and algorithms</li>
-                <li>Learn more about systems and software engineering</li>
-            </ol>
+                    <p class="skill-row">
+                        <label for="lvl-html">HTML:</label>
+                        <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
+                    </p>
 
-            <h3>Technical Glossary</h3>
+                    <p class="skill-row">
+                        <label for="lvl-css">CSS:</label>
+                        <meter id="lvl-css" value="0.7" min="0" max="1">70%</meter>
+                    </p>
 
-            <dl>
+                    <p class="skill-row">
+                        <label for="lvl-javascript">JavaScript:</label>
+                        <meter id="lvl-javascript"
+                               value="0.4"
+                               min="0"
+                               max="1"
+                               low="0.3"
+                               high="0.7"
+                               optimum="1">40%</meter>
+                    </p>
 
-                <dt>API</dt>
-                <dd>A way for software applications to communicate with each other.</dd>
+                    <!-- CANVAS SKILLS CHART -->
+                    <h3>Skills Chart</h3>
 
-                <dt>Backend</dt>
-                <dd>The server-side part of an application that handles logic and data.</dd>
+                    <canvas id="skillsChart" width="300" height="180">
+                        A chart showing my programming skill levels.
+                    </canvas>
 
-                <dt>Database</dt>
-                <dd>A system used to store and organize data.</dd>
+                </div>
 
-                <dt>Framework</dt>
-                <dd>A structured foundation that helps developers build software applications.</dd>
+                <!-- LEARNING ROADMAP -->
+                <div class="skill-group">
 
-            </dl>
+                    <h3>Learning Roadmap</h3>
 
-            <!-- SKILL METERS -->
-            <h3>Skill Levels</h3>
+                    <ol>
+                        <li>Strengthen programming and problem-solving skills</li>
+                        <li>Build practical web applications</li>
+                        <li>Improve backend development with Django</li>
+                        <li>Study data structures and algorithms</li>
+                        <li>Learn more about systems and software engineering</li>
+                    </ol>
 
-            <p class="skill-row">
-                <label for="lvl-python">Python:</label>
-                <meter id="lvl-python" value="0.8" min="0" max="1">80%</meter>
-            </p>
+                </div>
 
-            <p class="skill-row">
-                <label for="lvl-html">HTML:</label>
-                <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
-            </p>
+                <!-- TECHNICAL GLOSSARY -->
+                <div class="skill-group">
 
-            <p class="skill-row">
-                <label for="lvl-css">CSS:</label>
-                <meter id="lvl-css" value="0.7" min="0" max="1">70%</meter>
-            </p>
+                    <h3>Technical Glossary</h3>
 
-            <p class="skill-row">
-                <label for="lvl-javascript">JavaScript:</label>
-                <meter id="lvl-javascript"
-                       value="0.4"
-                       min="0"
-                       max="1"
-                       low="0.3"
-                       high="0.7"
-                       optimum="1">40%</meter>
-            </p>
+                    <dl>
 
-            <!-- CANVAS SKILLS CHART -->
-            <h3>Skills Chart</h3>
+                        <dt>API</dt>
+                        <dd>A way for software applications to communicate with each other.</dd>
 
-            <canvas id="skillsChart" width="300" height="180">
-                A chart showing my programming skill levels.
-            </canvas>
+                        <dt>Backend</dt>
+                        <dd>The server-side part of an application that handles logic and data.</dd>
+
+                        <dt>Database</dt>
+                        <dd>A system used to store and organize data.</dd>
+
+                        <dt>Framework</dt>
+                        <dd>A structured foundation that helps developers build software applications.</dd>
+
+                    </dl>
+
+                </div>
+
+            </div>
 
         </section>
 
@@ -272,32 +296,50 @@
 
             <h2>Projects</h2>
 
-            <article class="card">
+            <div class="project-grid">
 
-                <h3>JunubMart <span class="badge">New</span></h3>
+                <!-- PROJECT 1 -->
+                <article class="card">
 
-                <p>
-                    <strong>JunubMart</strong> is a Django-based marketplace for buying, selling,
-                    and renting products and properties, focused on the South Sudanese market.
-                </p>
+                    <h3>JunubMart <span class="badge">New</span></h3>
 
-                <p>
-                    Technologies include <code>Python</code>, <code>Django</code>,
-                    <code>HTML</code>, <code>CSS</code>, and <code>SQLite</code>.
-                </p>
+                    <p>
+                        <strong>JunubMart</strong> is a Django-based marketplace for buying, selling,
+                        and renting products and properties, focused on the South Sudanese market.
+                    </p>
 
-            </article>
+                    <p>
+                        Technologies include <code>Python</code>, <code>Django</code>,
+                        <code>HTML</code>, <code>CSS</code>, and <code>SQLite</code>.
+                    </p>
 
-            <article class="card">
+                </article>
 
-                <h3>Portfolio Website</h3>
+                <!-- PROJECT 2 -->
+                <article class="card">
 
-                <p>
-                    A personal portfolio website documenting my skills, projects, education,
-                    and journey as a Software Engineering student.
-                </p>
+                    <h3>Portfolio Website</h3>
 
-            </article>
+                    <p>
+                        A personal portfolio website documenting my skills, projects, education,
+                        and journey as a Software Engineering student.
+                    </p>
+
+                </article>
+
+                <!-- PROJECT 3 -->
+                <article class="card">
+
+                    <h3>Calculator Project</h3>
+
+                    <p>
+                        This calculator project demonstrates practical programming
+                        skills and problem-solving through a simple calculation tool.
+                    </p>
+
+                </article>
+
+            </div>
 
             <h3>Projects Summary</h3>
 
