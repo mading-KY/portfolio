@@ -432,10 +432,13 @@ fieldset {
 /* ---------- Table Styling ---------- */
 
 .table-wrap {
+    display: block;
     width: 100%;
     max-width: 100%;
+    min-width: 0;
     overflow-x: auto;
     margin: 1rem 0;
+    -webkit-overflow-scrolling: touch;
 }
 
 table {
@@ -446,13 +449,16 @@ table {
     background-color: var(--surface);
 }
 
+/* Consistent cell alignment and text wrapping */
+
 th,
 td {
     border: 1px solid var(--border);
-    padding: 0.75rem;
+    padding: 0.6rem;
     text-align: left;
     vertical-align: top;
-    overflow-wrap: break-word;
+    overflow-wrap: anywhere;
+    word-break: normal;
 }
 
 th {
@@ -469,18 +475,19 @@ caption {
     color: var(--primary);
 }
 
-/* Projects Summary column proportions */
+/* Projects Summary table */
 
 .projects-table {
-    min-width: 680px;
+    width: 100%;
+    table-layout: fixed;
 }
 
 .projects-table th:nth-child(1) {
-    width: 20%;
+    width: 19%;
 }
 
 .projects-table th:nth-child(2) {
-    width: 24%;
+    width: 23%;
 }
 
 .projects-table th:nth-child(3) {
@@ -488,21 +495,22 @@ caption {
 }
 
 .projects-table th:nth-child(4) {
-    width: 18%;
+    width: 20%;
 }
 
-/* Academic Record column proportions */
+/* Academic Record table */
 
 .academic-table {
-    min-width: 650px;
+    width: 100%;
+    table-layout: fixed;
 }
 
 .academic-table th:nth-child(1) {
-    width: 38%;
+    width: 35%;
 }
 
 .academic-table th:nth-child(2) {
-    width: 22%;
+    width: 25%;
 }
 
 .academic-table th:nth-child(3) {
@@ -853,6 +861,9 @@ iframe {
         --bg: #0f1722;
         --surface: #1b2635;
         --border: #2c3a4d;
+
+        /* Dark alternate row background for readable table text */
+        --row-alt: #243247;
 
         --overlay: rgba(15, 23, 34, 0.9);
         --glow: #3a2e17;
