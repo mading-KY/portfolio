@@ -546,3 +546,77 @@ a.back-to-top {
     border: 1px solid #d5dde8;
     text-align: center;
 }
+
+/* ---------- Lab 23: Flexbox ---------- */
+
+/* Part A — Header layout */
+
+header {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+/* Flexbox now handles the spacing around the logo and photo */
+
+#logo,
+header img {
+    margin: 0;
+}
+
+/* Align the header text to the left */
+
+.hero-text,
+.hero-text h1,
+.hero-text .tagline {
+    text-align: left;
+}
+
+.hero-text h1 {
+    margin: 0 0 0.5rem;
+}
+
+/* Part B — Navigation menu and footer */
+
+body > nav {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+}
+
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer p {
+    margin: 0.25rem 0;
+}
+
+/* Part C — Contact links as a row of chips */
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.contact-links p {
+    margin: 0;
+    padding: 0.4rem 0.8rem;
+    background-color: white;
+    border: 1px solid #d5dde8;
+}
+
+/* Your turn — Skill meter rows */
+
+.skill-row {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}

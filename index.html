@@ -21,10 +21,13 @@
 
 </head>
 
-
 <body>
 
     <header id="top">
+
+        <canvas id="logo" width="120" height="120">
+            MM - Mading Majok
+        </canvas>
 
         <img src="images/profile.jpg"
              alt="Portrait of Mading Majok"
@@ -32,46 +35,44 @@
              width="200"
              height="200">
 
-        <!-- Personal MM Canvas Logo -->
-        <canvas id="logo" width="120" height="120">
-            MM - Mading Majok
-        </canvas>
+        <div class="hero-text">
 
-        <h1>Mading Majok — Software Engineer</h1>
+            <h1>Mading Majok — Software Engineer</h1>
 
-        <p class="tagline">Software Engineering Student — Software, Databases & AI/Data</p>
-
-        <p>
-            Software Engineering student exploring web applications,
-            systems, and the craft of building useful software.
-        </p>
-
-
-        <button type="button" class="btn" onclick="openHireDialog()">Hire me</button>
-
-        <dialog id="hireDialog">
-
-            <h2>Open to Opportunities</h2>
+            <p class="tagline">Software Engineering Student — Software, Databases & AI/Data</p>
 
             <p>
-                I am open to internship opportunities and suitable
-                freelance web development projects.
+                Software Engineering student exploring web applications,
+                systems, and the craft of building useful software.
             </p>
 
-            <p>
-                <a href="#contact">Send me a message</a>
-                or
-                <a href="files/cv.pdf" download>
-                    download my <abbr title="Curriculum Vitae">CV</abbr>
-                </a>.
-            </p>
+            <button type="button" class="btn" onclick="openHireDialog()">Hire me</button>
 
-            <button type="button"
-                    onclick="document.getElementById('hireDialog').close()">
-                Close
-            </button>
+            <dialog id="hireDialog">
 
-        </dialog>
+                <h2>Open to Opportunities</h2>
+
+                <p>
+                    I am open to internship opportunities and suitable
+                    freelance web development projects.
+                </p>
+
+                <p>
+                    <a href="#contact">Send me a message</a>
+                    or
+                    <a href="files/cv.pdf" download>
+                        download my <abbr title="Curriculum Vitae">CV</abbr>
+                    </a>.
+                </p>
+
+                <button type="button"
+                        onclick="document.getElementById('hireDialog').close()">
+                    Close
+                </button>
+
+            </dialog>
+
+        </div>
 
     </header>
 
@@ -84,7 +85,6 @@
         <a href="#education">Education</a>
         <a href="#contact">Contact</a>
     </nav>
-
 
     <main>
 
@@ -136,7 +136,6 @@
 
         </section>
 
-
         <!-- INSPIRATION SECTION -->
         <aside>
 
@@ -159,7 +158,6 @@
             </iframe>
 
         </aside>
-
 
         <!-- SKILLS SECTION -->
         <section id="skills">
@@ -203,7 +201,6 @@
 
             </ul>
 
-
             <h3>Learning Roadmap</h3>
 
             <ol>
@@ -213,7 +210,6 @@
                 <li>Study data structures and algorithms</li>
                 <li>Learn more about systems and software engineering</li>
             </ol>
-
 
             <h3>Technical Glossary</h3>
 
@@ -233,26 +229,25 @@
 
             </dl>
 
-
             <!-- SKILL METERS -->
             <h3>Skill Levels</h3>
 
-            <p>
+            <p class="skill-row">
                 <label for="lvl-python">Python:</label>
                 <meter id="lvl-python" value="0.8" min="0" max="1">80%</meter>
             </p>
 
-            <p>
+            <p class="skill-row">
                 <label for="lvl-html">HTML:</label>
                 <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
             </p>
 
-            <p>
+            <p class="skill-row">
                 <label for="lvl-css">CSS:</label>
                 <meter id="lvl-css" value="0.7" min="0" max="1">70%</meter>
             </p>
 
-            <p>
+            <p class="skill-row">
                 <label for="lvl-javascript">JavaScript:</label>
                 <meter id="lvl-javascript"
                        value="0.4"
@@ -263,7 +258,6 @@
                        optimum="1">40%</meter>
             </p>
 
-
             <!-- CANVAS SKILLS CHART -->
             <h3>Skills Chart</h3>
 
@@ -272,7 +266,6 @@
             </canvas>
 
         </section>
-
 
         <!-- PROJECTS SECTION -->
         <section id="projects-section">
@@ -295,7 +288,6 @@
 
             </article>
 
-
             <article class="card">
 
                 <h3>Portfolio Website</h3>
@@ -306,7 +298,6 @@
                 </p>
 
             </article>
-
 
             <h3>Projects Summary</h3>
 
@@ -349,7 +340,6 @@
 
         </section>
 
-
         <!-- EDUCATION SECTION -->
         <section id="education">
 
@@ -364,13 +354,11 @@
                 coursework and personal projects.
             </p>
 
-
             <p>
                 <label for="degree">Degree progress:</label>
                 <progress id="degree" value="50" max="100">50%</progress>
                 50%
             </p>
-
 
             <h3>Academic Record</h3>
 
@@ -420,14 +408,12 @@
 
             </table>
 
-
             <p>
                 Addis Ababa Science and Technology University,
                 <time datetime="2024-11">November 2024</time> – present
             </p>
 
         </section>
-
 
         <!-- CONTACT SECTION -->
         <section id="contact">
@@ -439,23 +425,25 @@
                 useful solutions.
             </p>
 
-            <p>
-                <a href="files/cv.pdf" download>Download my CV</a>
-            </p>
+            <div class="contact-links">
 
+                <p>
+                    <a href="files/cv.pdf" download>Download my CV</a>
+                </p>
 
-            <p>
-                GitHub:
-                <a href="https://github.com/mading-KY">Visit my GitHub</a>
-            </p>
+                <p>
+                    GitHub:
+                    <a href="https://github.com/mading-KY">Visit my GitHub</a>
+                </p>
 
-            <p>
-                LinkedIn:
-                <a href="https://www.linkedin.com/in/mading-majok-3b2b20384/">
-                    Visit my LinkedIn
-                </a>
-            </p>
+                <p>
+                    LinkedIn:
+                    <a href="https://www.linkedin.com/in/mading-majok-3b2b20384/">
+                        Visit my LinkedIn
+                    </a>
+                </p>
 
+            </div>
 
             <!-- IMAGE MAP -->
             <img src="images/connect-banner.png"
@@ -482,7 +470,6 @@
 
             </map>
 
-
             <h3>Where I Study</h3>
 
             <iframe
@@ -494,7 +481,6 @@
                 loading="lazy"
                 referrerpolicy="strict-origin-when-cross-origin">
             </iframe>
-
 
             <!-- CONTACT FORM -->
             <h3>Send Me a Message</h3>
@@ -531,7 +517,6 @@
                            title="Enter 10 digits starting with 09 or 07">
 
                 </fieldset>
-
 
                 <fieldset>
 
@@ -611,7 +596,6 @@
 
                 </fieldset>
 
-
                 <fieldset>
 
                     <legend>Your Message</legend>
@@ -665,7 +649,6 @@
 
                 </fieldset>
 
-
                 <button type="submit" class="btn">Send Message</button>
                 <button type="reset" class="btn btn-secondary">Clear</button>
 
@@ -674,7 +657,6 @@
         </section>
 
     </main>
-
 
     <!-- FOOTER -->
     <footer>
@@ -687,7 +669,6 @@
         </p>
 
     </footer>
-
 
     <!-- CANVAS JAVASCRIPT -->
     <script>
@@ -715,7 +696,6 @@
         logoCtx.textAlign = "center";
         logoCtx.textBaseline = "middle";
         logoCtx.fillText("MM", 60, 60);
-
 
         // ==================================
         // SKILLS BAR CHART
